@@ -45,7 +45,7 @@ Historically, university student residence operations (housing application intak
 flowchart TB
     subgraph Clients["User Surfaces"]
         Web["🌐 Student Web Portal<br/><b>Astro 5 + Tailwind v4 + SSR</b><br/><i>(Mobile-first, responsive)</i>"]
-        Desktop["🖥️ Staff Operations Console<br/><b>PySide6 (Qt 6) + Python 3.11</b><br/><i>(Live 2s sync, dense UI)</i>"]
+        Desktop["🖥️ Staff Operations Console<br/><b>PySide6 (Qt 6) + Python 3.15</b><br/><i>(Live 2s sync, dense UI)</i>"]
         MCP["🤖 AI Operations Assistant<br/><b>Cloudflare Workers (MCP)</b><br/><i>(ChatGPT integration)</i>"]
     end
 

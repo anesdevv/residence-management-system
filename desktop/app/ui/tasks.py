@@ -128,10 +128,11 @@ class _Task(QRunnable):
             except RuntimeError:
                 pass
         finally:
+            _task_finished()
             try:
                 self.signals.finished.emit()
             except RuntimeError:
-                _task_finished()
+                pass
 
 
 @dataclass
@@ -335,7 +336,6 @@ class TaskRunner(QObject):
             return
         self._tasks.pop(id(task.signals), None)
         self._release_key(task)
-        _task_finished()
         if task.on_finished is not None:
             try:
                 task.on_finished()

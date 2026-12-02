@@ -383,7 +383,7 @@ def build_html() -> str:
     </div>
     <div class="card highlight">
       <h3>🖥️ Staff Operations Console</h3>
-      <p><strong>Platform:</strong> PySide6 (Qt 6) + Python 3.11</p>
+      <p><strong>Platform:</strong> PySide6 (Qt 6) + Python 3.15</p>
       <p>Administrative desktop workstation: 2-second background sync worker, roster matching, room allocations, desk inquiry references, and async photo viewer.</p>
     </div>
     <div class="card">
@@ -717,7 +717,7 @@ def main():
         str(OUTPUT_HTML),
     ]
 
-    result = subprocess.run(cmd, capture_output=True, text=True)
+    result = subprocess.run(cmd, capture_output=True, text=True, encoding="utf-8")
     if result.returncode != 0:
         print(f"Error generating PDF: {result.stderr}")
         return 1

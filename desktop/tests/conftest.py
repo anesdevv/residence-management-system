@@ -4,7 +4,7 @@ from __future__ import annotations
 
 import os
 import pytest
-from PySide6.QtCore import QSettings
+from PySide6.QtCore import QSettings, QThreadPool
 from PySide6.QtWidgets import QApplication
 from desktop import i18n
 
@@ -26,6 +26,11 @@ def _reset_i18n_test_environment():
         pass
     i18n.init("en")
     yield
+    app = QApplication.instance()
+    if app is not None:
+        app.processEvents()
+        QThreadPool.globalInstance().waitForDone(5000)
+        app.processEvents()
     try:
         QSettings("RESIVO", "StaffConsole").remove("general/language")
     except Exception:

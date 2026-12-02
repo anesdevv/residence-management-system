@@ -145,4 +145,6 @@ def test_main_window_minimize_to_tray_lifecycle(qapp, monkeypatch):
             assert not close_event.isAccepted()
             assert mock_min_tray.called
 
-        win.hide()
+        win._closing = True
+        win._shutdown_confirmed = True
+        win.close()

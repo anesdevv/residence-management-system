@@ -34,7 +34,7 @@
 RÉSIVO (*Résidence Universitaire*) provides an operations system for university student housing across four components:
 
 1. **Resident Web Portal (`web/`)**: responsive web application built with Astro 5 and Tailwind CSS v4. Enrolled students register with their university card ID and a required contact-only email address (zero emails sent), sign in with card ID + password, check housing approval status, access digital resident passes, report dormitory maintenance issues with photos, and submit room transfer requests. See [docs/auth-simple.md](./docs/auth-simple.md).
-2. **Staff Operations Console (`desktop/`)**: administrative desktop workstation built with Python 3.11 and PySide6 (Qt 6). Housing staff review pending applications, verify students against university rosters, assign room blocks, manage maintenance tickets with an asynchronous photo viewer, adjudicate room swaps, and configure staff accounts.
+2. **Staff Operations Console (`desktop/`)**: administrative desktop workstation built with Python 3.15 and PySide6 (Qt 6). Housing staff review pending applications, verify students against university rosters, assign room blocks, manage maintenance tickets with an asynchronous photo viewer, adjudicate room swaps, and configure staff accounts.
 3. **AI Facility Assistant (`mcp-worker/` and `mcp/`)**: Model Context Protocol (MCP) server deployed to Cloudflare Workers. Enables authorized staff to query occupancy statistics, pending tickets, and dormitory status through ChatGPT or compatible MCP clients.
 4. **Backend Infrastructure (`supabase/`)**: Supabase (PostgreSQL 15, Auth, Storage) configured with Row Level Security (RLS) policies, versioned migrations, and transactional PL/pgSQL stored procedures.
 

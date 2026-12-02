@@ -154,4 +154,6 @@ def test_main_window_close_event_handling(qapp, monkeypatch):
             win.request_quit()
             assert mock_close.called
 
-        win.hide()
+        win._closing = True
+        win._shutdown_confirmed = True
+        win.close()

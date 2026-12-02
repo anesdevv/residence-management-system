@@ -37,7 +37,7 @@ Original task spec: see the user's previous message (Steps 0–6 + Definition of
   unreachable project (`nyskuckqdaexfaykujva`, connection timeouts). The real project is only reachable
   via the CLI and REST.
 - **No local Docker / no local Supabase.** Verification is done against the hosted project via the CLI + REST.
-- **Python venv:** `mcp/.venv` (Python 3.11.16, created with `uv`). Run it as
+- **Python venv:** `mcp/.venv` (Python 3.15.2, created with `uv`). Run it as
   `& "mcp\.venv\Scripts\python.exe" ...` (PowerShell needs `&` for quoted exe paths).
   Reinstall deps: `uv pip install --python "mcp\.venv\Scripts\python.exe" -r mcp\requirements.txt`.
 - **Installed (verified working):** mcp **1.30.0** (deliberately `<2` — see below), supabase 2.32.0,
